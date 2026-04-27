@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 60px;
+}
+
+nav{
+    position: relative;
+    left: 48vw;
+}
+
+.title {
+    font-family: serif;
+    font-size: 1.4rem;
+    letter-spacing: 3px;
+}
+
+.title a {
+    text-decoration: none;
+    color: white;
+}
+
+.navMenu {
+    display: flex;
+}
+
+.navLink {
+    text-decoration: none;
+    color: #FFAE42;
+    font-size: 0.85rem;
+    margin-left: 30px;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+}
+
+.navLink:hover {
+    color: white;
+}
+
+.galleryContainer {
+    padding-top: 40px;
+    padding-bottom: 40px;
+    padding-left: 60px;
+    padding-right: 60px;
+}
+
+.pageHeading {
+    font-family: serif;
+    font-size: 3rem;
+    font-weight: 300;
+    letter-spacing: 8px;
+    margin-bottom: 60px;
+}
+
+.categorySection {
+    margin-bottom: 80px;
+}
+
+.categoryTitle {
+    font-family: serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+    letter-spacing: 4px;
+    color: #FFAE42;
+    margin-bottom: 30px;
+}
+
+.pinsContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.pinItem {
+    flex: 0 1 calc(25% - 15px);
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.pinImage {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.pinItem:hover {
+    transform: scale(1.1);
+}
+
+@media (max-width: 1100px) {
+    .pinItem {
+        flex: 0 1 calc(33.33% - 14px);
+    }
+}
+
+@media (max-width: 768px) {
+    .pinItem {
+        flex: 0 1 calc(50% - 10px);
+    }
+
+    nav{
+        position: relative;
+        left: 0;
+    }
+    
+    .navbar {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .navMenu {
+        margin-top: 20px;
+    }
+
+    .navLink {
+        margin: 0 15px;
+    }
+
+    .pageHeading {
+        font-size: 2rem;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .pinItem {
+        flex: 0 1 100%;
+    }
+}

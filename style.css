@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 60px;
+}
+
+nav{
+    position: relative;
+    left: 48vw;
+}
+
+.title {
+    font-family: serif; 
+    font-size: 1.4rem;
+    letter-spacing: 3px;
+    font-weight: 400;
+}
+
+.title a {
+    text-decoration: none;
+    color: white;
+}
+
+.navLink {
+    text-decoration: none;
+    color: #FFAE42;
+    font-size: 0.85rem;
+    margin-left: 30px;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+}
+
+.navLink:hover {
+    color: white;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    padding-right: 60px;
+    min-height: 80vh;
+}
+
+.siteTitle {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-right: 40px;
+}
+
+.siteTitleName {
+    font-family: serif;
+    font-size: 3.2rem;
+    font-weight: 300;
+    letter-spacing: 6px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 0.9rem;
+    letter-spacing: 10px;
+    color: white;
+    margin-bottom: 40px;
+}
+
+.portfolioButton {
+    display: inline-block;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 40px;
+    padding-right: 40px;
+    text-decoration: none;
+    background-color: #FFAE42;
+    color: black;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    transition: all 0.4s ease;
+}
+
+.portfolioButton:hover {
+    background-color: black;
+    color: white;
+    border: white 2px solid;
+}
+
+.eyeCatcherContainer {
+    flex: 1;
+    display: flex;
+}
+
+.eyeCatcher {
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+}
+
+@media (max-width: 1024px) {
+    main {
+        flex-direction: column-reverse;
+        padding-top: 40px;
+        padding-bottom: 40px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .siteTitle {
+        padding-right: 0;
+        margin-top: 50px;
+    }
+
+    .siteTitleName {
+        font-size: 2.2rem;
+    }
+
+    nav{
+        position: relative;
+        left: 0;
+    }
+
+    .navbar {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .titleContainer {
+        margin-bottom: 20px;
+    }
+
+    .navLink {
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+}
